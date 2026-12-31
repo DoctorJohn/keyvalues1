@@ -27,6 +27,6 @@ jobs:
 
       - name: Lint
         run: |
-          uv run ruff check keyvalues1 tests
-          uv run ruff format --check keyvalues1 tests
+          uv run ruff check .
+          uv run ruff format --check .
           uv run mypy keyvalues1 tests
